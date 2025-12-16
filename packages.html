@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MAKEYOURTRIP | Packages</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        .packages-section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .package-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .package-card {
+            width: 300px;
+            margin: 20px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.2);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .package-card:hover {
+            transform: scale(1.05);
+        }
+
+        .package-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .package-details {
+            padding: 15px;
+        }
+
+        .package-details h3 {
+            margin: 10px 0;
+            color: #2196F3;
+        }
+
+        .price {
+            font-weight: bold;
+            color: green;
+        }
+
+        .package-details button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #f1f1f1;
+            padding: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>MAKEYOURTRIP</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="packages.html">Packages</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<!-- PACKAGES SECTION -->
+<section class="packages-section">
+    <h2>Our Tour Packages</h2>
+    <p>Choose from our best travel destinations</p>
+
+    <div class="package-container">
+
+        <!-- Package 1 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <div class="package-details">
+                <h3>Goa Beach Tour</h3>
+                <p>4 Days / 3 Nights</p>
+                <p class="price">₹15,000</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+            <div class="package-details">
+                <h3>Manali Adventure</h3>
+                <p>5 Days / 4 Nights</p>
+                <p class="price">₹22,000</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+            <div class="package-details">
+                <h3>Kerala Backwaters</h3>
+                <p>6 Days / 5 Nights</p>
+                <p class="price">₹25,000</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <!-- Package 4 -->
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+            <div class="package-details">
+                <h3>Rajasthan Heritage</h3>
+                <p>7 Days / 6 Nights</p>
+                <p class="price">₹30,000</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 MAKEYOURTRIP | Travel with Comfort
+</footer>
+
+</body>
+</html>
